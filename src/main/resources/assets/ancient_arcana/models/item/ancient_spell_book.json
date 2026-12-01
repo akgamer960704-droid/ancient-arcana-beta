@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "loader": "forge:separate_transforms",
+  "base": {
+    "parent": "irons_spellbooks:item/template_spell_book_model",
+    "textures": {
+      "book": "ancient_arcana:item/spell_book_models/ancient_spell_book",
+      "particle": "ancient_arcana:item/spell_book_models/ancient_spell_book"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "item/generated",
+      "textures": {
+        "layer0": "ancient_arcana:item/ancient_spell_book"
+      }
+    },
+    "head": {
+      "parent": "irons_spellbooks:item/template_spell_book_model_open",
+      "textures": {
+        "book": "ancient_arcana:item/spell_book_models/ancient_spell_book",
+        "particle": "ancient_arcana:item/spell_book_models/ancient_spell_book"
+      }
+    }
+  }
+}
