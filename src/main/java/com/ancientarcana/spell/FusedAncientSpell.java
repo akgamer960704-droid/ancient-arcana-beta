@@ -197,11 +197,6 @@ public class FusedAncientSpell extends AbstractSpell implements IAncientSpell, I
     }
 
     @Override
-    public ResourceLocation getSpellIconResource() {
-        return this.firstSpell.getSpellIconResource();
-    }
-
-    @Override
     public int getManaCost(int level) {
         return this.firstSpell.getManaCost(this.firstMaxLevel) + this.secondSpell.getManaCost(this.secondMaxLevel);
     }
