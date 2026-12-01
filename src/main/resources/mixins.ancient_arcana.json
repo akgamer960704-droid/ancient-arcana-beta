@@ -12,7 +12,8 @@
     "InscriptionTableMenuMixin",
     "CancelCastPacketMixin",
     "MagicDataMixin",
-    "SpellRegistryMixin"
+    "SpellRegistryMixin",
+    "AbstractSpellIconMixin"
   ],
   "client": [
     "ClientSpellCastCancelMixin",
