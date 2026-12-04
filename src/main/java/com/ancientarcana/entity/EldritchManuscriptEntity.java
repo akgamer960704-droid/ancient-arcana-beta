@@ -327,7 +327,7 @@ public class EldritchManuscriptEntity extends Entity implements GeoEntity {
         }
         int next = Math.floorMod(getScrollOffset() + (delta > 0 ? 1 : -1), pages);
         setScrollOffset(next);
-        this.level().playSound(null, this.blockPosition(), SoundEvents.SCULK_CHARGE, SoundSource.BLOCKS, 0.55F, 1.25F);
+        this.level().playSound(null, this.blockPosition(), SoundEvents.SCULK_BLOCK_CHARGE, SoundSource.BLOCKS, 0.55F, 1.25F);
         if (this.level() instanceof ServerLevel sl) {
             sl.sendParticles(SCULK_TEAL_DUST, getX(), getY() + 0.78D, getZ(), 14, 0.24D, 0.24D, 0.24D, 0.02D);
             sl.sendParticles(ParticleTypes.SCULK_CHARGE_POP, getX(), getY() + 0.78D, getZ(), 6, 0.20D, 0.20D, 0.20D, 0.02D);
